@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="time icon">
+            <div class="time">⌚</div>
+            <p>Time</p>
+        </div>
+        <div class="stopwatch icon">
+            <div class="stopwatch">⏱</div>
+            <p>Stopwatch</p>
+        </div>
+        <div class="timers icon">
+            <div class="timers">⏰</div>
+            <p>Timers</p>
+        </div>
+    </div>
+    <div class="main">
+        <div class="time-screen">
+            <h1 class="time-screen-time"><abbr title="">00:00:00 AM</abbr></h1>
+        </div>
+        <div class="stopwatch-screen">
+            <h1 class="stopwatch-screen-time">00:00:00.000</h1>
+            <button class="stopwatch-screen-play">Play</button>
+            <button class="stopwatch-screen-pause">Pause</button>
+            <button class="stopwatch-screen-reset">Reset</button>
+        </div>
+        <div class="timers-screen"> 
+            <div class="currentTimers">
+                
+            </div>
+            <button class="timers-screen-createTimer">Create new timer</button>
+        </div>
+        <div class="timers-timer-screen">
+            <h1 class="timers-timer-screen-time">1:00:00</h1>
+            <button class="timers-play">&#9658;</button>
+            <button class="timers-pause">&#x23f8;</button>
+            <button class="timers-reset">🔄</button>
+        </div>
+    </div>
+    <script src="script.js" type="module"></script>
+</body>
+</html>
